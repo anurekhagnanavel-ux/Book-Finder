@@ -1,0 +1,142 @@
+/* ============================
+   CLEAN PREMIUM STYLE - FINAL FIX
+   ============================ */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Background fix */
+body {
+  background: linear-gradient(180deg, #0b0f1c 0%, #12172a 50%, #181c33 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  font-family: "Inter", "Poppins", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* --- Main container --- */
+#root,
+.min-h-screen {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glassy, Copilot-style search bar */
+.glass-bar {
+  background: rgba(25, 29, 45, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 50px;
+  width: 500px;
+  height: 65px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.glass-bar:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 25px rgba(147, 112, 219, 0.4);
+}
+
+.glass-bar input {
+  width: 90%;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #f1f5f9;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 0 10px;
+}
+
+.glass-bar input::placeholder {
+  color: #9ca3af;
+}
+
+.glass-bar span {
+  cursor: pointer;
+  font-size: 22px;
+  color: #cbd5e1;
+  transition: 0.3s;
+}
+
+.glass-bar span:hover {
+  color: #ec4899;
+  transform: scale(1.1);
+}
+
+/* Title and subtitle */
+h1 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #06b6d4, #a855f7, #ec4899);
+  -webkit-background-clip: text;
+  color: transparent;
+  text-shadow: 0 0 20px rgba(168, 85, 247, 0.3);
+  margin-bottom: 12px;
+}
+
+p {
+  font-size: 18px;
+  color: #cbd5e1;
+  margin-bottom: 25px;
+}
+
+/* Book cards */
+.book-card {
+  background: #1f2547;
+  border: 1px solid #2e376e;
+  border-radius: 1rem;
+  padding: 1rem;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+.book-card:hover {
+  border-color: #ec4899;
+  box-shadow: 0 0 25px rgba(236, 72, 153, 0.3);
+  transform: translateY(-5px);
+}
+
+/* Animation for icon */
+@keyframes pulse-slow {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 8px rgba(236, 72, 153, 0.3));
+  }
+  50% {
+    filter: drop-shadow(0 0 18px rgba(168, 85, 247, 0.5));
+  }
+}
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .glass-bar {
+    width: 85%;
+    height: 58px;
+  }
+  h1 {
+    font-size: 2.3rem;
+  }
+}
